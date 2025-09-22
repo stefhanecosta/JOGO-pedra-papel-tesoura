@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pedra, Papel e Tesoura</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="https://unpkg.com/feather-icons"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gradient-to-br from-gray-400 via-gray-500 to-gray-600 min-h-screen flex flex-col items-center justify-center p-4">
+
+
+    <div class="max-w-2xl w-full bg-white rounded-xl shadow-lg overflow-hidden p-8" data-aos="zoom-in">
+    <div class="text-center mb-8">
+      <h1 class="text-3xl font-bold text-gray-800 mb-2">Pedra, Papel e Tesoura</h1>
+      <p class="text-gray-600">Escolha sua jogada abaixo</p>
+    </div>
+
+    <!-- Botões de escolha -->
+    <div class="flex justify-center space-x-4 mb-8">
+      <button class="botao-escolha border-blue-200" data-escolha="pedra">
+        <i data-feather="hexagon" class="text-blue-500 w-20 h-20"></i>
+        <span>Pedra</span>
+      </button>
+      <button class="botao-escolha border-green-200" data-escolha="papel">
+        <i data-feather="file" class="text-green-500 w-20 h-20"></i>
+        <span>Papel</span>
+      </button>
+      <button class="botao-escolha border-red-200" data-escolha="tesoura">
+        <i data-feather="scissors" class="text-red-500 w-20 h-20"></i>
+        <span>Tesoura</span>
+      </button>
+    </div>
+
+    <!-- Escolhas do jogador e do computador -->
+    <div class="flex justify-between items-center mb-6">
+      <div class="text-center">
+        <h3 class="font-semibold text-gray-700 mb-2">Você</h3>
+        <div id="escolha-jogador" class="w-20 h-20 mx-auto flex items-center justify-center">
+          <i data-feather="help-circle" class="text-gray-400 w-20 h-20"></i>
+        </div>
+      </div>
+      <div class="text-center">
+        <h3 class="font-semibold text-gray-700 mb-2">Computador</h3>
+        <div id="escolha-computador" class="w-20 h-20 mx-auto flex items-center justify-center">
+          <i data-feather="help-circle" class="text-gray-400 w-20 h-20"></i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Resultado e botão reiniciar -->
+    <div class="text-center mb-6">
+      <div id="resultado" class="texto-resultado text-xl font-bold h-8"></div>
+      <button id="reiniciar" class="mt-6 bg-blue-500 hover:bg-blue-600 text-white px-6 py-4 rounded-lg">
+        Reiniciar
+      </button>
+    </div>
+
+    <!-- Placar -->
+    <div class="flex justify-between items-center">
+      <div class="text-center">
+        <span class="text-sm text-gray-600">Vitórias</span>
+        <div id="vitorias" class="text-4xl font-bold text-green-600">0</div>
+      </div>
+      <div class="text-center">
+        <span class="text-sm text-gray-600">Empates</span>
+        <div id="empates" class="text-4xl font-bold text-yellow-600">0</div>
+      </div>
+      <div class="text-center">
+        <span class="text-sm text-gray-600">Derrotas</span>
+        <div id="derrotas" class="text-4xl font-bold text-red-600">0</div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

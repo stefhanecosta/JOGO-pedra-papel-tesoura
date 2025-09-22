@@ -1,0 +1,40 @@
+.choice-btn {
+  background: white;
+  padding: 1rem;
+  border-radius: 9999px;
+  border: 2px solid;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.3s ease;
+}
+.choice-btn span {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+}
+.choice-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+.choice-btn:active {
+  transform: scale(0.95);
+}
+
+.result-text {
+  min-height: 2rem;
+}
+
+@keyframes shake {
+  0%,100% {transform: translateX(0);}
+  25% {transform: translateX(-5px);}
+  75% {transform: translateX(5px);}
+}
+.shake {
+  animation: shake 0.3s ease-in-out;
+}
+
+
+
